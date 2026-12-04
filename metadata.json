@@ -1,0 +1,6 @@
+{
+  "name": "JJ Mills - Digital Signage & CMS",
+  "description": "Digital signage display and web-based CMS system for JJ Mills curry processing outlet in Colombo, Sri Lanka. Features 1280x720 landscape digital signage, real-time product/price management, price trend analytics, offline caching, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
